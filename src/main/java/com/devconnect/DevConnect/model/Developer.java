@@ -148,6 +148,8 @@ public class Developer {
     // Is this method safe?
     public void setSkills(List<Skill> skills) {
         if (skills == null) {
+            this.skills = new ArrayList<>();
+        }else{
             this.skills = skills;
         }
     }
